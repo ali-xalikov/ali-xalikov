@@ -14,7 +14,10 @@
 
 - 🎨 Ijodkor **Frontend dasturchi**: HTML, CSS, TypeScript va React bilan tez, qulay va harakatga boy interfeyslar yarataman.
 - ⚡ Asosiy yo'nalish: **React**, **TypeScript**, **Vite**, **Tailwind CSS** va animatsiyalar (GSAP, Three.js).
-- 🧩 Frontend bilan birga **backend** ham yozaman: **Node.js / NestJS**, **Python / FastAPI**, **PostgreSQL**.
+- 🧩 Frontend bilan birga **backend** ham yozaman: **Node.js / NestJS**, **Python / FastAPI**.
+- 🤖 **AI bilan ishlash**: LLM API'larni loyihalarga integratsiya qilish, AI asosidagi savol-javob tizimlari.
+- 🗄️ **Ma'lumotlar bazasi bilan ishlash**: **PostgreSQL**, sxemalarni loyihalash, so'rovlarni optimallashtirish, **SQLAlchemy** / ORM.
+- 🕒 **3 yillik staj (amaliy) tajribaga** egaman.
 - 🎯 Maqsadim: kuchli **Middle Frontend Engineer** bo'lish, tizimlarni to'g'ri loyihalash va zamonaviy UX/UI'ga e'tibor berish.
 
 ---
