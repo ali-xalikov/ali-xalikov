@@ -2,10 +2,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi,+I'm+Ali+Xalikov+%F0%9F%91%8B;Frontend+Developer;React+%C2%B7+TypeScript+%C2%B7+Vite;Ijodkor+frontend+dasturchi" alt="Typing SVG" />
 
-<p>
-  <a href="https://github.com/ali-xalikov"><img src="https://img.shields.io/badge/GitHub-ali--xalikov-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
 </div>
 
 ---
@@ -57,23 +53,4 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ali-xalikov&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ali-xalikov&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ali-xalikov&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="Trophies" />
-</p>
-
----
-
 > 💼 Freelance va jamoaviy loyihalar uchun ochiqman.
-
-<div align="center">
-
-⭐ Agar profil yoqsa, yulduzcha qo'yishni unutmang.
-
-</div>
