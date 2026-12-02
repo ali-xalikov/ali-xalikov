@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi,+I'm+Ali+Xalikov+%F0%9F%91%8B;Frontend+Developer;React+%C2%B7+TypeScript+%C2%B7+Vite;Ijodkor+frontend+dasturchi" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi,+I'm+Ali+Xalikov+%F0%9F%91%8B;Full-stack+Developer;React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+PostgreSQL" alt="Typing SVG" />
 
 </div>
 
@@ -8,13 +8,11 @@
 
 ## 📌 About Me
 
-- 🎨 Ijodkor **Frontend dasturchi**: HTML, CSS, TypeScript va React bilan tez, qulay va harakatga boy interfeyslar yarataman.
-- ⚡ Asosiy yo'nalish: **React**, **TypeScript**, **Vite**, **Tailwind CSS** va animatsiyalar (GSAP, Three.js).
-- 🧩 Frontend bilan birga **backend** ham yozaman: **Node.js / NestJS**, **Python / FastAPI**.
-- 🤖 **AI bilan ishlash**: LLM API'larni loyihalarga integratsiya qilish, AI asosidagi savol-javob tizimlari.
-- 🗄️ **Ma'lumotlar bazasi bilan ishlash**: **PostgreSQL**, sxemalarni loyihalash, so'rovlarni optimallashtirish, **SQLAlchemy** / ORM.
-- 🕒 **3 yillik staj (amaliy) tajribaga** egaman.
-- 🎯 Maqsadim: kuchli **Middle Frontend Engineer** bo'lish, tizimlarni to'g'ri loyihalash va zamonaviy UX/UI'ga e'tibor berish.
+- 🎨 **Full-stack developer** with **3 years of hands-on experience**, building responsive, fast and user-friendly web applications.
+- ⚡ Frontend: **React**, **TypeScript**, **Vite**, **Tailwind CSS**, plus animations with **GSAP** and **Three.js**.
+- 🧩 Backend: **Node.js / NestJS** and **Python / FastAPI**, with **PostgreSQL** and **SQLAlchemy** for data modeling and query optimization.
+- 🤖 Hands-on with **AI integration**: connecting LLM APIs to applications and building AI-powered Q&A systems.
+- 🎯 Goal: grow into a strong **Middle Full-stack Engineer**, focused on scalable system design and modern UX/UI.
 
 ---
 
@@ -53,4 +51,4 @@
 
 ---
 
-> 💼 Freelance va jamoaviy loyihalar uchun ochiqman.
+> 💼 Open to freelance and team projects.
